@@ -3,7 +3,7 @@
 The initial design proposed for the application follows an initial draft of the UI based on the requirements defined by me when having the idea for an MVP.
 
 
-## Design Draft
+## Design Draft: 1st Interaction
 
 ![First draft for Initial Layout](https://raw.githubusercontent.com/cristiadu/rate-my-everything/RME-22/docs/layout/drafts/initial-page-draft-1.jpg)
 
