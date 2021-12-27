@@ -10,6 +10,7 @@ The initial design proposed for the application follows an initial draft of the 
 ## Final Results
 
 `In Progress`
+Code: https://github.com/cristiadu/rate-my-everything/pull/23
 
 ## Thoughts while implementing it.
 
