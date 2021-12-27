@@ -5,7 +5,7 @@ The initial design proposed for the application follows an initial draft of the 
 
 ## Design Draft
 
-![Initial Layout Draft Image]([[https://raw.githubusercontent.com/cristiadu/rate-my-everything/RME-22/docs/layout/drafts/initial-page-draft-1.jpg|alt=octocat]])
+![](https://raw.githubusercontent.com/cristiadu/rate-my-everything/RME-22/docs/layout/drafts/initial-page-draft-1.jpg)
 
 ## Final Results
 
