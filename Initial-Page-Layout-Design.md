@@ -5,7 +5,7 @@ The initial design proposed for the application follows an initial draft of the 
 
 ## Design Draft: 1st Interaction
 
-![First draft for Initial Layout](https://raw.githubusercontent.com/cristiadu/rate-my-everything/RME-22/docs/layout/drafts/initial-page-draft-1.jpg)
+![First draft for Initial Layout](https://github.com/cristiadu/rate-my-everything/blob/main/docs/layout/drafts/initial-page-draft-1.jpg)
 
 ## Final Results
 
